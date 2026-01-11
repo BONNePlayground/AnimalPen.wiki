@@ -687,4 +687,13 @@ Place your interaction JSON files in your datapack or mod at:
 data/<namespace>/animal_interactions/<filename>.json
 ```
 
-Each file can contain one interaction definition.
+Each file can contain multiple interaction definitions:
+
+```
+{
+  "entity": "<entity_id>",
+  "interactions": [
+     ...
+   ]
+}
+```
