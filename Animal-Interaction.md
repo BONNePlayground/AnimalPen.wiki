@@ -33,8 +33,8 @@ An animal interaction is defined in JSON format with the following basic structu
   "cooldown": { ... },
   "text_lines": [ ... ],
   "run_functions": [ ... ],
-  "finish_functions": [ ... ].
-  "sound": <sound_file>
+  "finish_functions": [ ... ],
+  "sound": <sound_file>,
   "redstone_signal": [0-3]
 }
 ```
