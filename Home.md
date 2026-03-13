@@ -14,9 +14,9 @@ This system works in singleplayer and on servers.
 
 ## Pages
 
-- [[Item-Tags]]
-- [[Entity-Tags]]
-- [[Animal-Interactions]]
+- Changing Weapons: [[Item-Tags]]
+- Changing Pickable Mobs: [[Entity-Tags]]
+- Changing Interactions: [[Animal-Interactions]]
 - [[Datapack-Examples]]
 
 ---
