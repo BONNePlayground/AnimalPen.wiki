@@ -431,7 +431,7 @@ Functions are separated in 3 different types: Player, Dispenser and Trigger.
 By default, there are implemented 10 functions:
 - "animal_pen:feeding" - increases mob count on interaction. Can be triggered by player or dispenser
 - "animal_pen:duplicate" - duplicates mob count on interaction. Can be triggered by player or dispenser
-- "animal_pen:sheep_set_sheared" - changes sheep sheared status. Can be triggered by all 3
+- "animal_pen:mob_set_sheared" - changes mob sheared status [requires code implementation]. Can be triggered by all 3
 - "animal_pen:sheep_change_color" - changes sheep wool color. Can be triggered by player or dispenser
 - "animal_pen:mooshroom_set_effect" - applies effect to mooshroom. Can be triggered by player
 - "animal_pen:mooshroom_failed_effect" - fails to apply effect to mooshroom. Can be triggered by player
