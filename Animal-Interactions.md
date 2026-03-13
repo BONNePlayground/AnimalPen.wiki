@@ -155,6 +155,6 @@ data/minecraft/animal_interactions/cow.json
  
 The interaction JSON format is documented here:
  
-https://github.com/BONNePlayground/AnimalPen/wiki/Animal-Interaction
+https://github.com/BONNePlayground/AnimalPen/wiki/Animal-Interaction-Format
  
 That page explains all available fields.
