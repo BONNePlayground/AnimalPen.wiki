@@ -1,3 +1,8 @@
+Default data packs that are shipped together with the mod:
+
+- [animal_pens_2.3.0_1.18.2_default_datapack.zip](https://github.com/user-attachments/files/25975449/animal_pens_2.3.0_1.18.2_default_datapack.zip)
+
+
 ## Creating a Datapack
 
 > 📖 New to datapacks? See the [Minecraft Wiki guide on creating datapacks](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack).
@@ -29,7 +34,6 @@ your_custom_datapack/
 }
 ```
 
-> ✅ This is the default 1.18.2 datapack format.  
 > Use a different `pack_format` for newer Minecraft versions.
 
 ## Reloading Datapacks
