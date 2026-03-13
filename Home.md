@@ -4,9 +4,9 @@ Animal Pen supports datapack customization.
 
 Using datapacks you can:
 
-- Allows to change which items can attack pens, aquariums and aviary  
-- Allows to change which mobs can be picked up by animal cage, water container and bird catcher  
-- Allows to add, change or remove interactions with animals  
+- Change which weapons can attack the Animal Pen, Aquarium, and Aviary
+- Change which mobs can be picked up by the Animal Cage, Water Animal Container, and Bird Catcher
+- Add, modify, or remove interactions with animals
 
 This system works in singleplayer and on servers.
 
@@ -21,8 +21,9 @@ This system works in singleplayer and on servers.
 
 ---
 
-## Notes
+Notes
 
-- Changes can be applied using datapacks
-- Datapacks can add or override default behavior
-- Use `/reload` after editing datapacks
+* Works in singleplayer and on servers
+* Works with modded items
+* Works with modded mobs
+* Datapacks load automatically when the world starts
