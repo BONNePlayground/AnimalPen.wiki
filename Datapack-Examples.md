@@ -1,6 +1,6 @@
 ## Creating a Datapack
 
-> 📖 New to datapacks? See the [[Minecraft Wiki guide on creating datapacks](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack)](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack).
+> 📖 New to datapacks? See the [Minecraft Wiki guide on creating datapacks](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack).
 
 Create a datapack inside your world or global datapack folder.
 
