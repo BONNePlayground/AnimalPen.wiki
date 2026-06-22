@@ -17,6 +17,7 @@ Default data packs that are shipped together with the mod:
 - [animal_pen-datapack-fabric-1.21.9-2.4.1.zip](https://github.com/BONNePlayground/AnimalPen/releases/download/2.4.1-1.21.9/animal_pen-datapack-fabric-1.21.9-2.4.1.zip)
 - [animal_pen-datapack-fabric-1.21.11-2.4.1.zip](https://github.com/BONNePlayground/AnimalPen/releases/download/2.4.1-1.21.11/animal_pen-datapack-fabric-1.21.11-2.4.1.zip)
 - [animal_pen-datapack-26.1-2.4.1.zip](https://github.com/BONNePlayground/AnimalPen/releases/download/2.4.1-26.1/animal_pen-datapack-26.1-2.4.1.zip)
+- [animal_pen-datapack-26.2-2.4.2.zip](https://github.com/BONNePlayground/AnimalPen/releases/download/2.4.2-26.2/animal_pen-datapack-26.2-2.4.2.zip)
 
 
 
