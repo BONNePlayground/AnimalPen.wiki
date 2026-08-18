@@ -10,6 +10,8 @@ The Animal Pen, Aquariums and Aviary can output a **redstone signal** to indicat
 | **5** | `0101` | ✅ | ❌ | ✅ | ❌ |
 | **7** | `0111` | ✅ | ✅ | ✅ | ❌ |
 | **9** | `1001` | ✅ | ❌ | ❌ | ✅ |
+| **11** | `1011` | ✅ | ✅ | ❌ | ✅ |
+| **13** | `1101` | ✅ | ❌ | ✅ | ✅ |
 | **15** | `1111` | ✅ | ✅ | ✅ | ✅ |
 
 ## How the Signal Works
