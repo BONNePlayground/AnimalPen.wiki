@@ -1,5 +1,3 @@
-# Redstone Signal Output
-
 The Animal Pen, Aquariums and Aviary can output a **redstone signal** to indicate their current state. The signal strength acts as a compact status value, where different bits represent different available interactions.
 
 ## Signal States
