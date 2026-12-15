@@ -14,10 +14,20 @@ This system works in singleplayer and on servers.
 
 ## Pages
 
+### Datapacks
 - Changing Weapons: [[Item-Tags]]
 - Changing Pickable Mobs: [[Entity-Tags]]
 - Changing Interactions: [[Animal-Interactions]]
+- Interaction File Format: [[Animal-Interaction-Format]]
 - [[Datapack-Examples]]
+
+### Gameplay
+- Settings and Commands: [[Configuration]]
+- Automation with Redstone: [[Redstone-Signal-Output]]
+
+### Mod Developers
+- Custom Functions and Data Generation: [[Mod-Developers]]
+- Custom Pens, Aquariums, Aviaries and Mob Animations: [[Addon-API]]
 
 ---
 
